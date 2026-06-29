@@ -1,0 +1,160 @@
+.earnings-screen__header {
+  background: linear-gradient(160deg, var(--sp-navy-deep) 0%, var(--sp-blue-dark) 100%);
+  flex-shrink: 0;
+  padding-bottom: 36px;
+}
+
+.earnings-screen__title-row {
+  padding: 6px 18px 0;
+}
+
+.earnings-screen__title-row h1 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.earnings-screen__body {
+  padding: 0 16px 18px;
+  margin-top: -30px;
+}
+
+.earnings-screen__hero-card {
+  background: var(--sp-card);
+  border-radius: var(--sp-radius-lg);
+  box-shadow: var(--sp-shadow-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.earnings-screen__hero-card span {
+  font-size: 12.5px;
+  color: var(--sp-text-muted);
+  margin-bottom: 6px;
+}
+
+.earnings-screen__hero-card strong {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--sp-green-dark);
+}
+
+.earnings-screen__hero-stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--sp-blue);
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.earnings-screen__h2 {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--sp-text-muted);
+  margin: 0 0 10px;
+}
+
+.earnings-screen__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.earnings-screen__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--sp-card);
+  border-radius: var(--sp-radius-md);
+  box-shadow: var(--sp-shadow-sm);
+  padding: 12px 14px;
+}
+
+.earnings-screen__row-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #dbe9f8;
+  color: var(--sp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.earnings-screen__row-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.earnings-screen__row-text strong {
+  font-size: 13.5px;
+  color: var(--sp-ink);
+}
+
+.earnings-screen__row-text span {
+  font-size: 11.5px;
+  color: var(--sp-text-muted);
+}
+
+.earnings-screen__row-amount {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.earnings-screen__row-amount strong {
+  font-size: 14px;
+  color: var(--sp-green-dark);
+}
+
+.earnings-screen__row-amount svg {
+  color: var(--sp-text-faint);
+}
+
+.earnings-screen__payout-card {
+  display: flex;
+  gap: 12px;
+  background: var(--sp-info-bg);
+  border-radius: var(--sp-radius-md);
+  padding: 14px;
+}
+
+.earnings-screen__payout-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--sp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.earnings-screen__payout-card strong {
+  font-size: 13.5px;
+  color: var(--sp-blue-dark);
+  display: block;
+  margin-bottom: 3px;
+}
+
+.earnings-screen__payout-card p {
+  font-size: 12px;
+  color: var(--sp-text);
+  margin: 0;
+  line-height: 1.4;
+}

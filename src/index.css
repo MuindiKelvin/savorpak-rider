@@ -1,0 +1,120 @@
+:root {
+  /* Brand colors sampled from the SavorPak Rider App screens */
+  --sp-navy-deep: #002b54;
+  --sp-blue-dark: #003e7e;
+  --sp-blue: #0a4f96;
+  --sp-blue-mid: #0e5aa8;
+  --sp-blue-light: #4d86c7;
+  --sp-orange: #f7941e;
+  --sp-orange-dark: #e9810a;
+
+  --sp-green: #1c8a3c;
+  --sp-green-dark: #0e6e2c;
+  --sp-green-bg: #e7f6e0;
+  --sp-green-text: #1c8a3c;
+
+  --sp-red: #d6293e;
+  --sp-red-bg: #fbe9eb;
+
+  --sp-amber-bg: #fdf0db;
+  --sp-amber-text: #8a5a17;
+  --sp-amber-border: #f3dcae;
+
+  --sp-purple: #855ae7;
+  --sp-purple-bg: #efe9fc;
+
+  --sp-info-bg: #e8f1fb;
+  --sp-info-border: #cfe2f7;
+  --sp-info-text: #0a4f96;
+
+  --sp-ink: #0d1b2a;
+  --sp-text: #1c2b3a;
+  --sp-text-muted: #5b6b7c;
+  --sp-text-faint: #8a98a6;
+
+  --sp-border: #e3e8ee;
+  --sp-border-soft: #edf1f5;
+  --sp-bg: #f4f6f9;
+  --sp-card: #ffffff;
+
+  --sp-radius-sm: 8px;
+  --sp-radius-md: 12px;
+  --sp-radius-lg: 18px;
+  --sp-radius-pill: 999px;
+
+  --sp-shadow-sm: 0 1px 2px rgba(13, 27, 42, 0.06);
+  --sp-shadow-md: 0 4px 16px rgba(13, 27, 42, 0.08);
+  --sp-shadow-lg: 0 12px 32px rgba(13, 27, 42, 0.14);
+
+  --sp-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --app-max-width: 480px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--sp-font);
+  background: #d9dee5;
+  color: var(--sp-text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+input, button, select, textarea {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--sp-blue-light);
+  color: #fff;
+}
+
+/* Scrollbar tidy-up for desktop preview */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(13, 27, 42, 0.18);
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--sp-orange);
+  outline-offset: 2px;
+}

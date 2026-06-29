@@ -1,0 +1,85 @@
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  padding: 18px 10px 14px;
+  background: var(--sp-card);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.stepper::-webkit-scrollbar {
+  display: none;
+}
+
+.stepper__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  min-width: 58px;
+}
+
+.stepper__dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7ebef;
+  color: #9aa6b2;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.stepper__dot--done {
+  background: var(--sp-green);
+  color: #fff;
+}
+
+.stepper__dot--current {
+  background: var(--sp-blue);
+  color: #fff;
+}
+
+.stepper__dot--future {
+  background: #e7ebef;
+  color: #aab5c0;
+}
+
+.stepper__label {
+  margin-top: 6px;
+  font-size: 10.5px;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--sp-text-faint);
+  white-space: pre-line;
+  font-weight: 500;
+  max-width: 70px;
+}
+
+.stepper__label--done {
+  color: var(--sp-green-dark);
+  font-weight: 600;
+}
+
+.stepper__label--current {
+  color: var(--sp-blue);
+  font-weight: 700;
+}
+
+.stepper__line {
+  position: absolute;
+  top: 17px;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background-image: linear-gradient(to right, #c7cfd7 50%, transparent 50%);
+  background-size: 8px 2px;
+  z-index: 0;
+}
+
+.stepper__line--done {
+  background-image: linear-gradient(to right, var(--sp-green) 50%, transparent 50%);
+}

@@ -1,0 +1,101 @@
+.map-view {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  border-radius: var(--sp-radius-md);
+  overflow: hidden;
+  background: #e7ebee;
+  border: 1px solid var(--sp-border);
+}
+
+.map-view__bg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.map-view__pin {
+  position: absolute;
+}
+
+.map-view__pin--origin {
+  top: 28%;
+  left: 20%;
+}
+
+.map-view__pin--destination {
+  top: 60%;
+  left: 78%;
+}
+
+.map-view__pin-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--sp-blue);
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 4px rgba(10, 79, 150, 0.25);
+}
+
+.map-view__pin-marker {
+  width: 26px;
+  height: 26px;
+  position: relative;
+}
+
+.map-view__pin-marker span {
+  position: absolute;
+  inset: 0;
+  background: var(--sp-red);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  border: 2px solid #fff;
+}
+
+.map-view__label {
+  position: absolute;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 8px;
+  box-shadow: var(--sp-shadow-sm);
+  max-width: 150px;
+  line-height: 1.3;
+  color: var(--sp-text);
+}
+
+.map-view__label--origin {
+  top: 6%;
+  left: 6%;
+}
+
+.map-view__label--destination {
+  bottom: 8%;
+  right: 4%;
+  text-align: right;
+}
+
+.map-view__controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.map-view__control {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #fff;
+  border: none;
+  border-radius: var(--sp-radius-pill);
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sp-blue);
+  box-shadow: var(--sp-shadow-sm);
+  cursor: pointer;
+}

@@ -1,0 +1,124 @@
+.profile-screen__header {
+  background: linear-gradient(160deg, var(--sp-navy-deep) 0%, var(--sp-blue-dark) 100%);
+  flex-shrink: 0;
+  padding-bottom: 36px;
+}
+
+.profile-screen__title-row {
+  padding: 6px 18px 0;
+}
+
+.profile-screen__title-row h1 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.profile-screen__body {
+  padding: 0 16px 20px;
+  margin-top: -30px;
+}
+
+.profile-screen__card {
+  background: var(--sp-card);
+  border-radius: var(--sp-radius-lg);
+  box-shadow: var(--sp-shadow-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.profile-screen__avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #dbe9f8;
+  color: var(--sp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.profile-screen__card strong {
+  font-size: 17px;
+  color: var(--sp-ink);
+}
+
+.profile-screen__card span {
+  font-size: 12.5px;
+  color: var(--sp-text-muted);
+  margin-top: 3px;
+}
+
+.profile-screen__phone {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--sp-blue);
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.profile-screen__menu {
+  background: var(--sp-card);
+  border-radius: var(--sp-radius-md);
+  box-shadow: var(--sp-shadow-sm);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.profile-screen__menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--sp-border-soft);
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sp-text);
+  cursor: pointer;
+}
+
+.profile-screen__menu-item:last-child {
+  border-bottom: none;
+}
+
+.profile-screen__menu-item svg:first-child {
+  color: var(--sp-blue);
+  flex-shrink: 0;
+}
+
+.profile-screen__menu-item span {
+  flex: 1;
+  text-align: left;
+}
+
+.profile-screen__menu-item svg:last-child {
+  color: var(--sp-text-faint);
+  flex-shrink: 0;
+}
+
+.profile-screen__logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: var(--sp-red-bg);
+  color: var(--sp-red);
+  border: none;
+  border-radius: var(--sp-radius-md);
+  padding: 14px;
+  font-weight: 700;
+  font-size: 14.5px;
+  cursor: pointer;
+}

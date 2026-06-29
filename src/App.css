@@ -1,0 +1,64 @@
+.app-shell {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  background: #d9dee5;
+}
+
+.app-viewport {
+  width: 100%;
+  max-width: var(--app-max-width);
+  min-height: 100vh;
+  background: var(--sp-bg);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  box-shadow: var(--sp-shadow-lg);
+}
+
+/* On wider screens, present the app like a real phone with a frame,
+   so the experience reads correctly on desktop browsers too. */
+@media (min-width: 640px) {
+  .app-shell {
+    align-items: center;
+    padding: 32px 16px;
+  }
+
+  .app-viewport {
+    min-height: 844px;
+    max-height: 92vh;
+    border-radius: 36px;
+    overflow: hidden;
+    border: 8px solid #14151a;
+  }
+}
+
+@media (min-width: 640px) and (min-height: 1000px) {
+  .app-viewport {
+    min-height: 844px;
+  }
+}
+
+.app-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background: var(--sp-bg);
+  width: 100%;
+}
+
+.app-screen-scroll {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.status-bar-spacer {
+  height: var(--safe-top);
+  flex-shrink: 0;
+}

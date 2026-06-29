@@ -1,0 +1,172 @@
+.bottle-exchange-screen__body {
+  padding: 0 16px 20px;
+}
+
+.bottle-exchange-screen__delivered-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--sp-bg);
+  border-radius: var(--sp-radius-md);
+  padding: 16px;
+  margin: 14px 0 16px;
+}
+
+.bottle-exchange-screen__bottle-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #dbe9f8;
+  color: var(--sp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bottle-exchange-screen__delivered-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.bottle-exchange-screen__delivered-card strong {
+  font-size: 14.5px;
+  color: var(--sp-ink);
+}
+
+.bottle-exchange-screen__delivered-card span {
+  font-size: 12px;
+  color: var(--sp-text-muted);
+}
+
+.bottle-exchange-screen__delivered-amount {
+  font-size: 14px !important;
+  color: var(--sp-ink) !important;
+  font-weight: 700 !important;
+}
+
+.bottle-exchange-screen__question-card {
+  background: var(--sp-card);
+  border: 1px solid var(--sp-border-soft);
+  border-radius: var(--sp-radius-lg);
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bottle-exchange-screen__question-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--sp-green-bg);
+  color: var(--sp-green-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.bottle-exchange-screen__question-card strong {
+  font-size: 18px;
+  color: var(--sp-ink);
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.bottle-exchange-screen__question-card p {
+  font-size: 13px;
+  color: var(--sp-text-muted);
+  margin: 0 0 26px;
+  line-height: 1.4;
+  max-width: 280px;
+}
+
+.bottle-exchange-screen__counter {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1.5px solid var(--sp-border);
+  border-radius: var(--sp-radius-md);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.bottle-exchange-screen__counter button {
+  width: 56px;
+  height: 64px;
+  background: var(--sp-bg);
+  border: none;
+  color: var(--sp-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.bottle-exchange-screen__counter button:active {
+  background: var(--sp-border);
+}
+
+.bottle-exchange-screen__counter span {
+  width: 90px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--sp-ink);
+  border-left: 1.5px solid var(--sp-border);
+  border-right: 1.5px solid var(--sp-border);
+}
+
+.bottle-exchange-screen__expected {
+  font-size: 13.5px;
+  color: var(--sp-text-muted);
+}
+
+.bottle-exchange-screen__expected strong {
+  color: var(--sp-green-dark);
+  font-size: 14px;
+}
+
+.bottle-exchange-screen__actions {
+  padding: 14px 16px calc(14px + var(--safe-bottom));
+  background: var(--sp-card);
+  border-top: 1px solid var(--sp-border);
+  flex-shrink: 0;
+}
+
+.bottle-exchange-screen__confirm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background: var(--sp-green-dark);
+  color: #fff;
+  border: none;
+  border-radius: var(--sp-radius-md);
+  padding: 15px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.bottle-exchange-screen__confirm-btn span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.3;
+}
+
+.bottle-exchange-screen__confirm-btn small {
+  font-size: 11.5px;
+  font-weight: 500;
+  opacity: 0.9;
+}
